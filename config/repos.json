@@ -26,6 +26,9 @@
       "tintColor": "#FB7299"
     },
     {
+      "repo": "bdvajstudio/javdb"
+    },
+    {
       "repo": "AsrielXuwu/swift-c001apk",
       "name": "Swift C001APK",
       "subtitle": "原生 iOS SwiftUI 酷安第三方客户端",
