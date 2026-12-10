@@ -69,6 +69,66 @@
       ]
     },
     {
+      "name": "JavDB",
+      "bundleIdentifier": "com.javdb6.com",
+      "developerName": "bdvajstudio",
+      "subtitle": "来自 bdvajstudio/javdb",
+      "localizedDescription": "javdb official app",
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
+      "tintColor": "#0A84FF",
+      "version": "1.9.44",
+      "versionDate": "2026-12-10T01:11:41Z",
+      "size": 14682731,
+      "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa",
+      "versions": [
+        {
+          "version": "1.9.44",
+          "buildVersion": "1.9.44",
+          "date": "2026-12-10T01:11:41Z",
+          "localizedDescription": "JavDB v1.9.44\n\n1. 影片分享卡片：影片詳情頁右上選單可生成影片卡片，多款模板可選，一鍵保存到相冊\n2. 短評卡片：各短評列表都能把短評生成卡片保存分享\n3. 清單詳情頁支援「批量移除」影片\n4. 近期瀏覽支援多選移除\n5. 磁鏈列表新增排序（日期、文件大小、文件數），會記住上次的選擇\n6. 找磁鏈結果選單新增「使用Pikpak打開」\n7. 影片標題後的「[翻譯]」回來了，可在「我的」設定裡選擇 Bing、Google 或百度翻譯；長按標題可整段選取\n8. 啟動公告可選「30 天內不再提醒」，首頁新增「公告」按鈕，更新提示中也能查看公告取得最新網址\n9. 關於頁顯示其他可用網址\n10. 看短評分頁內容優化\n11. 其他優化和BUG修復\n\n⚠️ Android 版系統要求： Android 10+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 sideloadly 和 altstore工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa",
+          "size": 14682731,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.9.43",
+          "buildVersion": "1.9.43",
+          "date": "2026-12-01T05:10:57Z",
+          "localizedDescription": "JavDB v1.9.43\n\n- 影片封面增加破解可播放標籤\n- 「最新」頁在「全部」和「有碼」分類下，篩選列新增「LTX磁鏈」和「LTX可播放」\n- 類別篩選新增「可播放(破解)」\n- 修正 1.9.42 長按輸入框時整個畫面變空白、沒辦法貼上的問題。\n- 修正部分舊機型影片離線下載後合併失敗、或合併後聲音中斷的問題（Android）。\n- 修正部分 Android 10 機型（如 Redmi 聯發科機種）影片完全無法播放的問題。\n- 修正 iPhone 橫向全螢幕播放時，底部控制列離邊緣太遠、進度條下方露出一條沒變暗的畫面的問題。\n- 其他優化和修正。\n\n⚠️ Android 版系統要求： Android 12+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.43/jdb_official_v1.9.43.7.ipa",
+          "size": 14525898,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.9.42",
+          "buildVersion": "1.9.42",
+          "date": "2026-11-29T01:54:45Z",
+          "localizedDescription": "JavDB v1.9.42\n\n- 支持 Android 10 和 11\n- 「看短評」页恢复「上周热评」「上月热评」\n- 优化界面表现\n- 修复部分片源离线下载合并失败的问题。\n- 修复Android 指纹解锁问题。\n\n⚠️ Android 版系統要求 Android 10+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.42/jdb_official_v1.9.42.8.ipa",
+          "size": 14526645,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.9.41",
+          "buildVersion": "1.9.41",
+          "date": "2026-11-21T11:48:21Z",
+          "localizedDescription": "JavDB v1.9.41\n\n- 修正離線下載閃退問題\n- 離線影片支援系統分享\n- 匯出的影片檔名改為「番號_下載完成日期」，方便辨認與整理\n\n⚠️ Android 版系統要求 Android 12+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.41/jdb_official_v1.9.41.1.ipa",
+          "size": 14394317,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.9.40",
+          "buildVersion": "1.9.40",
+          "date": "2026-11-20T16:32:01Z",
+          "localizedDescription": "JavDB v1.9.40\n\n1.9.40 正式版更新內容：\n\n- 修正部分華為麒麟機型無法播放影片的問題\n- 增加平板支援橫向使用\n- 增加字號大小設定，可跟隨系統或手動選擇五種大小\n- 增加「APP切換列表畫面模糊」設定開關\n- 修復拖動進度後播放器卡住或從頭播放的問題\n- 修復iOS Face ID 被要求2次的問題\n- 其他優化和問題修復\n\n⚠️ Android 版系統要求 Android 12+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.40/jdb_official_v1.9.40.8.ipa",
+          "size": 14387781,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Swift C001APK",
       "bundleIdentifier": "app.asxw.s001.ios",
       "developerName": "AsrielXuwu",
@@ -141,6 +201,17 @@
       "notify": true,
       "url": "https://github.com/liuliuya2333/LiLite/releases",
       "appID": "com.liuliuya.PiliNative"
+    },
+    {
+      "title": "JavDB 1.9.44",
+      "identifier": "com.javdb6.com-1.9.44",
+      "caption": "JavDB v1.9.44",
+      "date": "2026-12-10T01:11:41Z",
+      "tintColor": "#0A84FF",
+      "imageURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
+      "notify": true,
+      "url": "https://github.com/bdvajstudio/javdb/releases",
+      "appID": "com.javdb6.com"
     },
     {
       "title": "Swift C001APK 2.3.1",

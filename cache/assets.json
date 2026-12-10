@@ -1,5 +1,86 @@
 {
   "assets": {
+    "772526282": {
+      "hasIcon": true,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
+      "meta": {
+        "buildVersion": "1.9.40",
+        "bundleIdentifier": "com.javdb6.com",
+        "entitlements": [],
+        "entitlementsSource": "none",
+        "iconName": "Payload/Runner.app/AppIcon60x60@2x.png",
+        "minOSVersion": "15.0",
+        "name": "JavDB",
+        "privacy": {
+          "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+          "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+          "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+          "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+        },
+        "version": "1.9.40",
+        "warnings": [
+          "未在二进制中找到可解析的代码签名 entitlements"
+        ]
+      },
+      "repo": "bdvajstudio/javdb",
+      "sha256": "0c7779ccb5d97b525b0935cb4b6575806db2efbeb2d98015b42a3314e84dd908",
+      "size": 14387781,
+      "updatedAt": "2026-11-20T16:31:54Z"
+    },
+    "775408309": {
+      "hasIcon": true,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
+      "meta": {
+        "buildVersion": "1.9.41",
+        "bundleIdentifier": "com.javdb6.com",
+        "entitlements": [],
+        "entitlementsSource": "none",
+        "iconName": "Payload/Runner.app/AppIcon60x60@2x.png",
+        "minOSVersion": "15.0",
+        "name": "JavDB",
+        "privacy": {
+          "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+          "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+          "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+          "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+        },
+        "version": "1.9.41",
+        "warnings": [
+          "未在二进制中找到可解析的代码签名 entitlements"
+        ]
+      },
+      "repo": "bdvajstudio/javdb",
+      "sha256": "b51e69d952035a7277f6638c570c1ea5edd055b11557ea3fc6fcec84886ef7ff",
+      "size": 14394317,
+      "updatedAt": "2026-11-21T11:48:18Z"
+    },
+    "806715476": {
+      "hasIcon": true,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
+      "meta": {
+        "buildVersion": "1.9.42",
+        "bundleIdentifier": "com.javdb6.com",
+        "entitlements": [],
+        "entitlementsSource": "none",
+        "iconName": "Payload/Runner.app/AppIcon60x60@2x.png",
+        "minOSVersion": "15.0",
+        "name": "JavDB",
+        "privacy": {
+          "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+          "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+          "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+          "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+        },
+        "version": "1.9.42",
+        "warnings": [
+          "未在二进制中找到可解析的代码签名 entitlements"
+        ]
+      },
+      "repo": "bdvajstudio/javdb",
+      "sha256": "eff0b41bf4fd3b145a90fdd18b0b37edd86cd6e8d129f3b92f993194d630e5db",
+      "size": 14526645,
+      "updatedAt": "2026-11-29T01:54:21Z"
+    },
     "810814935": {
       "hasIcon": true,
       "iconURL": "https://raw.githubusercontent.com/example/altstore-source/main/icons/app.asxw.s001.ios.png",
@@ -24,6 +105,33 @@
       "sha256": "742ce259b435e2d926fc9c3fb6887cac8d6c2d2b187a92232afa88b76c29bd15",
       "size": 9475246,
       "updatedAt": "2026-11-30T02:43:16Z"
+    },
+    "815883260": {
+      "hasIcon": true,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
+      "meta": {
+        "buildVersion": "1.9.43",
+        "bundleIdentifier": "com.javdb6.com",
+        "entitlements": [],
+        "entitlementsSource": "none",
+        "iconName": "Payload/Runner.app/AppIcon60x60@2x.png",
+        "minOSVersion": "15.0",
+        "name": "JavDB",
+        "privacy": {
+          "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+          "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+          "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+          "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+        },
+        "version": "1.9.43",
+        "warnings": [
+          "未在二进制中找到可解析的代码签名 entitlements"
+        ]
+      },
+      "repo": "bdvajstudio/javdb",
+      "sha256": "4e97a28b3a90476159453f900830ecbe4726223c112c5f62c930fa07ece0adfd",
+      "size": 14525898,
+      "updatedAt": "2026-12-01T05:10:49Z"
     },
     "822482013": {
       "hasIcon": true,
@@ -519,8 +627,35 @@
       "sha256": "986b1900a450bb8b4cf252087a2733c22a8617c7130cddf0c4783c823d2d24c6",
       "size": 37697627,
       "updatedAt": "2026-12-09T18:18:48Z"
+    },
+    "858059590": {
+      "hasIcon": true,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
+      "meta": {
+        "buildVersion": "1.9.44",
+        "bundleIdentifier": "com.javdb6.com",
+        "entitlements": [],
+        "entitlementsSource": "none",
+        "iconName": "Payload/Runner.app/AppIcon60x60@2x.png",
+        "minOSVersion": "15.0",
+        "name": "JavDB",
+        "privacy": {
+          "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+          "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+          "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+          "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+        },
+        "version": "1.9.44",
+        "warnings": [
+          "未在二进制中找到可解析的代码签名 entitlements"
+        ]
+      },
+      "repo": "bdvajstudio/javdb",
+      "sha256": "8634d5882aff97a8e5992d3f4b774dc10c4868adf80a66306669ff182a0844e8",
+      "size": 14682731,
+      "updatedAt": "2026-12-10T01:11:32Z"
     }
   },
-  "updatedAt": "2026-12-10T15:05:47Z",
+  "updatedAt": "2026-12-10T15:16:05Z",
   "version": 1
 }
