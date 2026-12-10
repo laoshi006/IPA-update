@@ -77,7 +77,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
-          if [ -z "$(git status --porcelain)" ]; then
+          git add source.json
+          for dir in icons cache; do
+            if [ -d "$dir" ]; then git add "$dir"; fi
+          done
+          # 只看已暂存的改动：build.log、scripts/__pycache__ 等未跟踪文件不算变化，
+          # 否则没有实质更新时会因 "nothing added to commit" 而失败
+          if git diff --cached --quiet; then
             echo "没有变化，跳过提交。"
             exit 0
           fi
@@ -86,10 +92,6 @@ jobs:
           git config "http.$GITHUB_SERVER_URL/.extraheader" "AUTHORIZATION: basic $AUTH"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add source.json
-          for dir in icons cache; do
-            if [ -d "$dir" ]; then git add "$dir"; fi
-          done
           git commit -m "chore: 更新软件源 [skip ci]"
           # 定时任务与手动触发可能撞车，先变基再推送
           git pull --rebase --autostash origin "$GITHUB_REF_NAME" || true
