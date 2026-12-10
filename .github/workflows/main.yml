@@ -1,0 +1,96 @@
+name: 更新软件源
+
+on:
+  schedule:
+    # 每 6 小时自动同步一次（GitHub 定时任务可能延迟数分钟，属正常现象）
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "忽略缓存，重新下载并解析所有 IPA"
+        type: boolean
+        default: false
+  push:
+    paths:
+      - "config/repos.json"
+      - "scripts/**"
+      - ".github/workflows/main.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-source-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      # 不用 actions/checkout：它按提交 SHA 抓取，遇到 SHA-256 仓库会报
+      # "couldn't find remote ref <sha>"。这里先查仓库的哈希算法，再按对应格式初始化并按分支抓取，
+      # SHA-1 与 SHA-256 仓库都能正常检出。
+      - name: 检出仓库
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git --version
+          ALGO=$(curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/hash-algorithm" \
+            | python3 -c 'import json,sys; print(json.load(sys.stdin)["hash_algorithm"])')
+          echo "仓库哈希算法: $ALGO"
+          git init --object-format="$ALGO" .
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          # 公开仓库匿名抓取即可，鉴权留到推送步骤，避免令牌异常导致检出失败
+          git fetch --no-tags --depth=1 origin "$GITHUB_REF_NAME"
+          git checkout -B "$GITHUB_REF_NAME" FETCH_HEAD
+          git status --short
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 生成 source.json
+        id: build
+        env:
+          # 使用内置令牌调用 GitHub API（额度 5000 次/小时）
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -o pipefail
+          python scripts/build_source.py ${{ inputs.force && '--force' || '' }} | tee build.log
+
+      - name: 写入运行摘要
+        if: always()
+        run: |
+          {
+            echo "### 软件源更新结果"
+            echo ""
+            echo '```text'
+            tail -n 60 build.log 2>/dev/null || echo "（无日志）"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 提交并推送
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "没有变化，跳过提交。"
+            exit 0
+          fi
+          # 令牌只写入 .git/config，不会进入任何提交内容
+          AUTH=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')
+          git config "http.$GITHUB_SERVER_URL/.extraheader" "AUTHORIZATION: basic $AUTH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source.json
+          for dir in icons cache; do
+            if [ -d "$dir" ]; then git add "$dir"; fi
+          done
+          git commit -m "chore: 更新软件源 [skip ci]"
+          # 定时任务与手动触发可能撞车，先变基再推送
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" || true
+          git push origin "HEAD:$GITHUB_REF_NAME"
