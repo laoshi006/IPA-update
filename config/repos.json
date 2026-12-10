@@ -1,0 +1,37 @@
+{
+  "source": {
+    "name": "IPA Update",
+    "identifier": "com.laoshi006.ipa-update",
+    "subtitle": "自动同步 GitHub Releases",
+    "description": "由 GitHub Actions 每 6 小时自动生成，收录下列仓库 Release 中的 IPA。",
+    "website": "https://github.com/laoshi006/ipa-update",
+    "tintColor": "#0A84FF"
+  },
+  "urlPrefix": "",
+  "defaults": {
+    "maxVersions": 5,
+    "maxReleases": 10,
+    "includePrerelease": false,
+    "appPermissions": "auto",
+    "useReleaseNotes": true,
+    "newsFromReleases": true
+  },
+  "repos": [
+    {
+      "repo": "liuliuya2333/LiLite",
+      "name": "轻哩 LiLite",
+      "subtitle": "iOS 原生 SwiftUI 第三方哔哩哔哩客户端",
+      "developerName": "liuliuya2333",
+      "category": "entertainment",
+      "tintColor": "#FB7299"
+    },
+    {
+      "repo": "AsrielXuwu/swift-c001apk",
+      "name": "Swift C001APK",
+      "subtitle": "原生 iOS SwiftUI 酷安第三方客户端",
+      "developerName": "AsrielXuwu",
+      "category": "social",
+      "tintColor": "#0FC060"
+    }
+  ]
+}
