@@ -127,7 +127,7 @@
     },
     "823380741": {
       "hasIcon": true,
-      "iconURL": "https://raw.githubusercontent.com/example/altstore-source/main/icons/app.asxw.s001.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/app.asxw.s001.ios.png",
       "meta": {
         "buildVersion": "1",
         "bundleIdentifier": "app.asxw.s001.ios",
@@ -202,7 +202,7 @@
     },
     "824059886": {
       "hasIcon": true,
-      "iconURL": "https://raw.githubusercontent.com/example/altstore-source/main/icons/app.asxw.s001.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/app.asxw.s001.ios.png",
       "meta": {
         "buildVersion": "1",
         "bundleIdentifier": "app.asxw.s001.ios",
@@ -252,7 +252,7 @@
     },
     "827529706": {
       "hasIcon": true,
-      "iconURL": "https://raw.githubusercontent.com/example/altstore-source/main/icons/app.asxw.s001.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/app.asxw.s001.ios.png",
       "meta": {
         "buildVersion": "1",
         "bundleIdentifier": "app.asxw.s001.ios",
@@ -277,7 +277,7 @@
     },
     "840405207": {
       "hasIcon": true,
-      "iconURL": "https://raw.githubusercontent.com/example/altstore-source/main/icons/app.asxw.s001.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/app.asxw.s001.ios.png",
       "meta": {
         "buildVersion": "1",
         "bundleIdentifier": "app.asxw.s001.ios",
@@ -327,7 +327,7 @@
     },
     "841361197": {
       "hasIcon": true,
-      "iconURL": null,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "meta": {
         "buildVersion": "91",
         "bundleIdentifier": "com.liuliuya.PiliNative",
@@ -381,7 +381,7 @@
     },
     "841701735": {
       "hasIcon": true,
-      "iconURL": "https://raw.githubusercontent.com/example/altstore-source/main/icons/app.asxw.s001.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/app.asxw.s001.ios.png",
       "meta": {
         "buildVersion": "1",
         "bundleIdentifier": "app.asxw.s001.ios",
@@ -406,7 +406,7 @@
     },
     "844832582": {
       "hasIcon": true,
-      "iconURL": null,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "meta": {
         "buildVersion": "92",
         "bundleIdentifier": "com.liuliuya.PiliNative",
@@ -435,7 +435,7 @@
     },
     "848248414": {
       "hasIcon": true,
-      "iconURL": null,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "meta": {
         "buildVersion": "93",
         "bundleIdentifier": "com.liuliuya.PiliNative",
@@ -464,7 +464,7 @@
     },
     "853921079": {
       "hasIcon": true,
-      "iconURL": null,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "meta": {
         "buildVersion": "94",
         "bundleIdentifier": "com.liuliuya.PiliNative",
@@ -493,7 +493,7 @@
     },
     "856634730": {
       "hasIcon": true,
-      "iconURL": null,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "meta": {
         "buildVersion": "95",
         "bundleIdentifier": "com.liuliuya.PiliNative",
@@ -521,6 +521,6 @@
       "updatedAt": "2026-12-09T18:18:48Z"
     }
   },
-  "updatedAt": "2026-12-10T14:15:49Z",
+  "updatedAt": "2026-12-10T14:59:17Z",
   "version": 1
 }
