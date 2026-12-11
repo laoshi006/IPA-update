@@ -16,11 +16,20 @@
       "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "tintColor": "#FB7299",
       "category": "entertainment",
-      "version": "1.0.70",
-      "versionDate": "2026-12-09T18:18:50Z",
-      "size": 37697627,
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+      "version": "1.0.71",
+      "versionDate": "2026-12-11T01:26:00Z",
+      "size": 37794235,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
       "versions": [
+        {
+          "version": "1.0.71",
+          "buildVersion": "96",
+          "date": "2026-12-11T01:26:00Z",
+          "localizedDescription": "LiLite 1.0.71\n\n### 新功能\n\n- 主题商店的预览改成展示主题的「我的」页：\n  - 卡片上能看到这个主题的「我的」页头图。\n  - 详情页把「我的」页和首页并排摆出来。\n  - 没有「我的」页头图的主题照旧显示首页。\n- 主题可以给「我的」页头部放一段循环视频：\n  - 视频没有声音，叠在同一位置的头图上播放。\n  - 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n  - 和头图一样只在 iPhone 上显示。\n- 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n  - 在设置 › 播放器 › 字幕样式里调。\n  - 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n- 「我的」加了大会员入口：\n  - 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n  - 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n### 改进\n\n- 主题商店更快了：\n  - 主题列表压缩后再传，没有变化时不再整份重新下载。\n  - 预览图会缓存，翻回来不用重新加载。\n  - 卡片不再画看不见的阴影和图标。\n  - 主题装扮页的已安装列表、搜索和预览也更流畅。\n- iPhone Duo 展开竖着拿时，首页和动态的顶栏升到状态栏那一行，卡片往上多出约 107 pt。\n- iPad…",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
+          "size": 37794235,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.70",
           "buildVersion": "95",
@@ -55,15 +64,6 @@
           "localizedDescription": "LiLite 1.0.67\n\n### 新功能\n\n- 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n- 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n- 设置 › 详情与播放控制 里加了两个开关：\n  - 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n  - 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n### 改进\n\n- 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n- 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n- 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。\n\n### 修复\n\n- 投币不再弹「非法访问」。投币需要账号完成过「我的 › 移动端授权」，没授权时会提示先去授权。\n- 非全屏播放时，选了字幕…",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
           "size": 37003036,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.66",
-          "buildVersion": "91",
-          "date": "2026-12-06T15:00:56Z",
-          "localizedDescription": "LiLite 1.0.66\n\n### 新功能\n\n- 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n- 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n- iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n### 改进\n\n- iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n- 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n### 修复\n\n- iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n- 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。\n- iPad 开「改用侧边栏」后，横屏显示左下角竖栏时，系统顶部标签栏不再一起出现；在视频页上转屏，顶栏也不会盖到视频页上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source…",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
-          "size": 35999434,
           "minOSVersion": "17.0"
         }
       ]
@@ -192,10 +192,10 @@
   ],
   "news": [
     {
-      "title": "轻哩 LiLite 1.0.70",
-      "identifier": "com.liuliuya.PiliNative-1.0.70",
-      "caption": "LiLite 1.0.70",
-      "date": "2026-12-09T18:18:50Z",
+      "title": "轻哩 LiLite 1.0.71",
+      "identifier": "com.liuliuya.PiliNative-1.0.71",
+      "caption": "LiLite 1.0.71",
+      "date": "2026-12-11T01:26:00Z",
       "tintColor": "#FB7299",
       "imageURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "notify": true,
