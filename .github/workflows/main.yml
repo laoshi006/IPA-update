@@ -2,8 +2,8 @@ name: 更新软件源
 
 on:
   schedule:
-    # 每 6 小时自动同步一次（GitHub 定时任务可能延迟数分钟，属正常现象）
-    - cron: "22 */6 * * *"
+    # 北京时间，每 3 小时自动同步一次（GitHub 定时任务可能延迟数分钟，属正常现象）
+    - cron: "22 1,4,7,10,13,16,19,22 * * *"
   workflow_dispatch:
     inputs:
       force:
