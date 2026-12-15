@@ -483,35 +483,6 @@
       "size": 10563607,
       "updatedAt": "2026-12-06T16:37:58Z"
     },
-    "848248414": {
-      "hasIcon": true,
-      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
-      "meta": {
-        "buildVersion": "93",
-        "bundleIdentifier": "com.liuliuya.PiliNative",
-        "entitlements": [],
-        "entitlementsSource": "none",
-        "iconName": "Payload/PiliNative.app/AppIcon60x60@2x.png",
-        "minOSVersion": "17.0",
-        "name": "LiLite",
-        "privacy": {
-          "NSCameraUsageDescription": "用于扫描二维码，以及在对话中拍照添加附件",
-          "NSFaceIDUsageDescription": "验证身份以导入或导出登录账号",
-          "NSLocalNetworkUsageDescription": "发现并连接同一网络上的投屏设备",
-          "NSMicrophoneUsageDescription": "在你开启助手听写时，用麦克风接收你的语音。",
-          "NSPhotoLibraryAddUsageDescription": "保存你选择的图片、实况照片或视频截图",
-          "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
-        },
-        "version": "1.0.68",
-        "warnings": [
-          "未在二进制中找到可解析的代码签名 entitlements"
-        ]
-      },
-      "repo": "liuliuya2333/LiLite",
-      "sha256": "d2ae250851c16a633405ff2ac8598287c3181aca02773a8f88451e70ace62904",
-      "size": 37140992,
-      "updatedAt": "2026-12-08T01:49:11Z"
-    },
     "853921079": {
       "hasIcon": true,
       "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
@@ -824,8 +795,37 @@
       "sha256": "fa576cf2357b2d49274c125e9aa0dac3d76bcbdd981158ccc1fb8e723a1601a7",
       "size": 39887499,
       "updatedAt": "2026-12-14T04:53:16Z"
+    },
+    "880669937": {
+      "hasIcon": true,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
+      "meta": {
+        "buildVersion": "103",
+        "bundleIdentifier": "com.liuliuya.PiliNative",
+        "entitlements": [],
+        "entitlementsSource": "none",
+        "iconName": "Payload/PiliNative.app/AppIcon60x60@2x.png",
+        "minOSVersion": "17.0",
+        "name": "LiLite",
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描二维码，以及在对话中拍照添加附件",
+          "NSFaceIDUsageDescription": "验证身份以导入或导出登录账号",
+          "NSLocalNetworkUsageDescription": "发现并连接同一网络上的投屏设备",
+          "NSMicrophoneUsageDescription": "在你开启助手听写时，用麦克风接收你的语音。",
+          "NSPhotoLibraryAddUsageDescription": "保存你选择的图片、实况照片或视频到相册",
+          "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息（设备无法本地识别时，语音会交由 Apple 的语音识别服务处理）；在本机识别视频里的语音，生成 AI 字幕。"
+        },
+        "version": "1.0.78",
+        "warnings": [
+          "未在二进制中找到可解析的代码签名 entitlements"
+        ]
+      },
+      "repo": "liuliuya2333/LiLite",
+      "sha256": "c38b579cee7744d8658c3bcc9c1eb2913f26252dc3109616e5bd3932451b0106",
+      "size": 39962599,
+      "updatedAt": "2026-12-14T16:46:19Z"
     }
   },
-  "updatedAt": "2026-12-14T14:20:35Z",
+  "updatedAt": "2026-12-15T12:03:03Z",
   "version": 1
 }
