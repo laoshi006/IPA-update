@@ -16,11 +16,20 @@
       "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "tintColor": "#FB7299",
       "category": "entertainment",
-      "version": "1.0.79",
-      "versionDate": "2026-12-15T19:03:14Z",
-      "size": 40071096,
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+      "version": "1.0.80",
+      "versionDate": "2026-12-16T09:35:29Z",
+      "size": 40195621,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
       "versions": [
+        {
+          "version": "1.0.80",
+          "buildVersion": "105",
+          "date": "2026-12-16T09:35:29Z",
+          "localizedDescription": "LiLite 1.0.80\n\n### 新功能\n\n- 首页 ASMR 频道（默认不显示，在 设置 › 外观与布局 › 导航布局 › 首页频道 里添加）：\n  - 顶上是「全部收听」「随机」「定时关闭」和频道内搜索（搜 UP 主、触发音）；定时关闭开着时按钮上显示剩余时间。\n  - 按触发音分类：推荐、助眠、耳语、敲击、口腔音、采耳、按摩、翻书、心跳、情景、白噪音；可按综合、最多播放、最新发布、最多收藏排序，按时长筛选。\n  - 自动去掉和 ASMR 无关的视频（游戏实况、翻唱、测评之类），充电专属（只能试听）的不显示。\n  - 点一下视频，就以听视频的方式从这一条开始连着听当前列表，锁屏也不停；正在听的那条封面角上显示「收听中」。长按或 ⋮ 菜单里可以「看视频」「加入待播」。\n  - iPad 和 iPhone Duo 展开时按首页推荐那样的卡片排列。\n\n### 改进\n\n- 听视频起播更快：从头播时音频的索引和开头一次取回；在 Wi-Fi 下会预先取好前后各一个，切过去基本不用等（走流量、低数据模式不预取）。手机 Wi-Fi 实测点下到出声：视频页切听视频约 0.6–0.9 秒，自动连播到下一 P 约 0.5 秒。\n- 视频页播放器下面那排按钮换成官方的图标：字幕是「CC」框（开着字幕时是实心的），全屏是四角框，播放/暂停也换成官方那套。\n- iPhone Duo 展开竖着拿时，视…",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+          "size": 40195621,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.79",
           "buildVersion": "104",
@@ -55,15 +64,6 @@
           "localizedDescription": "LiLite 1.0.76\n\n### 新功能\n\n- 视频结束页（照官方客户端）：\n  - 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n  - 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n  - 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n- 合集 / 列表下一集倒计时（照官方客户端）：\n  - 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n  - 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n  - 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n  - 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n- 主题商店改版（GitHub #45）：\n  - 分类筛选：免费、大会员专属、社区原创、官方装扮、收藏集、已安装、我发布的。\n  - 按颜色找主题，可以和分类一起用。\n  - 排序可选推荐、最多下载、最新…",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
           "size": 39294017,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.75",
-          "buildVersion": "100",
-          "date": "2026-12-13T15:41:18Z",
-          "localizedDescription": "LiLite 1.0.75\n\n### 新功能\n\n- 听视频迷你条：\n  - 听视频页往下滑，会缩成页面底部的迷你条，声音继续；点迷你条放大回听视频页，点 ✕ 结束收听，视频停在听到的位置。\n  - 回到首页等主页面时，iOS 26.1 及以上的迷你条在底栏上的附件位，更早的系统浮在底栏上方。\n  - 打开别的视频时，听视频暂停让出，迷你条留着。\n- 全屏转屏按钮：开着竖屏方向锁定，或全屏保持原来方向时，手机转了方向，画面左侧中间会出现转屏按钮，点一下画面转到手持方向（直播间在右侧）。\n- SDR 转 HDR（Beta，设置 › 播放器 › 画面与音轨 › 画质增强）：把普通视频提亮，白色和高光进入 HDR 亮度。只在 HDR 屏幕上、对 App 内核播放的普通视频生效，直播和 HDR 片源不变，下次播放生效。默认关闭。\n- 首页封面比例可选 4:3 / 16:9（设置 › 外观与布局）：默认 4:3 同官方，16:9 显示完整封面。\n- 播放器按钮可以加「空降标记」（设置 › 播放器按钮）：开了空降助手或 AI 空降助手时出现，点开空降标记列表；上次分析失败时带红点，点一下重新分析。\n- Agent：\n  - 对话存在本机，重启后还在，按账号分开。\n  - 长按底栏打开 Agent。\n\n### 改进\n\n- 长按倍速重做：\n  - 按住画面时左右滑动调速度（0.5 倍到 4 倍），…",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
-          "size": 39107232,
           "minOSVersion": "17.0"
         }
       ]
@@ -192,10 +192,10 @@
   ],
   "news": [
     {
-      "title": "轻哩 LiLite 1.0.79",
-      "identifier": "com.liuliuya.PiliNative-1.0.79",
-      "caption": "LiLite 1.0.79",
-      "date": "2026-12-15T19:03:14Z",
+      "title": "轻哩 LiLite 1.0.80",
+      "identifier": "com.liuliuya.PiliNative-1.0.80",
+      "caption": "LiLite 1.0.80",
+      "date": "2026-12-16T09:35:29Z",
       "tintColor": "#FB7299",
       "imageURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "notify": true,
