@@ -12,7 +12,7 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "developerName": "liuliuya2333",
       "subtitle": "iOS 原生 SwiftUI 第三方哔哩哔哩客户端",
-      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
+      "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS, on TestFlight.",
       "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.liuliuya.PiliNative.png",
       "tintColor": "#FB7299",
       "category": "entertainment",
