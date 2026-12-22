@@ -795,8 +795,34 @@
       "sha256": "0ae28fb5d6458609dd706dce1f5f94cb17aa45be7c43dd407ad3ff0ff92296af",
       "size": 40195621,
       "updatedAt": "2026-12-16T09:35:28Z"
+    },
+    "919020549": {
+      "hasIcon": true,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/app.asxw.s001.ios.png",
+      "meta": {
+        "buildVersion": "1",
+        "bundleIdentifier": "app.asxw.s001.ios",
+        "entitlements": [],
+        "entitlementsSource": "none",
+        "iconName": "Payload/C001APK.app/AppIcon60x60@2x.png",
+        "minOSVersion": "26.1",
+        "name": "S001",
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "用于在发布二手闲置动态时获取当前所在城市与交易位置。",
+          "NSPhotoLibraryAddUsageDescription": "用于保存动态中的图片和实况照片到系统相册。",
+          "NSPhotoLibraryUsageDescription": "用于选择图片发布动态、回复或发送私信。"
+        },
+        "version": "3.0.0",
+        "warnings": [
+          "未在二进制中找到可解析的代码签名 entitlements"
+        ]
+      },
+      "repo": "AsrielXuwu/swift-c001apk",
+      "sha256": "981885ae2415a81db58b46e4a6e13fd2b90b766bd594c56c50d5c62eb1ce29a7",
+      "size": 11329022,
+      "updatedAt": "2026-12-22T02:08:57Z"
     }
   },
-  "updatedAt": "2026-12-18T22:05:53Z",
+  "updatedAt": "2026-12-22T02:42:25Z",
   "version": 1
 }

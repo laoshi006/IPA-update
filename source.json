@@ -137,11 +137,20 @@
       "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/app.asxw.s001.ios.png",
       "tintColor": "#0FC060",
       "category": "social",
-      "version": "2.5.2",
-      "versionDate": "2026-12-12T09:51:33Z",
-      "size": 10450528,
-      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
+      "version": "3.0.0",
+      "versionDate": "2026-12-22T02:08:57Z",
+      "size": 11329022,
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
       "versions": [
+        {
+          "version": "3.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T02:08:57Z",
+          "localizedDescription": "Swift C001APK (S001) v3.0.0\n\n## Swift C001APK（S001）v3.0.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v3.0.0`\n- **Commit**：`821b06f` — v3.0.0 - 现已可发布几乎所有类型的动态 - 话题/数码设备/应用/看看号等详情页可直接发布动态 - 调整分类滚轮/提示线的触控范围，增加分类滚轮/提示线默认收起不自动展开的选项，可调节提示线上下高度 - 优化发布动态按钮，新增收起/展开键盘按钮 - 优化动态中可跳转内容触发范围 - 修复应用详情页评论不加载的问题 - 优化发动态/评论/转发等弹窗中按钮的强调色\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：`Swift-C001APK-v3.0.0-unsigned.ipa`\n- **直接下载（固定文件名）**：`Swift-C001APK-unsigned.ipa`\n- **🚀 GitHub 代理加速下载（ghproxy）**：`Swift-C001APK-unsigned.ipa`\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Appl…",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
+          "size": 11329022,
+          "minOSVersion": "26.1"
+        },
         {
           "version": "2.5.2",
           "buildVersion": "1",
@@ -177,15 +186,6 @@
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
           "size": 10354082,
           "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.2.5",
-          "buildVersion": "1",
-          "date": "2026-12-02T20:54:48Z",
-          "localizedDescription": "Swift C001APK (S001) v2.2.5\n\n## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：`Swift-C001APK-v2.2.5-unsigned.ipa`\n- **直接下载（固定文件名）**：`Swift-C001APK-unsigned.ipa`\n- **🚀 GitHub 代理加速下载（ghproxy）**：`Swift-C001APK-unsigned.ipa`\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2…",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
-          "size": 14720338,
-          "minOSVersion": "26.1"
         }
       ]
     }
@@ -214,10 +214,10 @@
       "appID": "com.javdb6.com"
     },
     {
-      "title": "Swift C001APK 2.5.2",
-      "identifier": "app.asxw.s001.ios-2.5.2",
-      "caption": "Swift C001APK (S001) v2.5.2",
-      "date": "2026-12-12T09:51:33Z",
+      "title": "Swift C001APK 3.0.0",
+      "identifier": "app.asxw.s001.ios-3.0.0",
+      "caption": "Swift C001APK (S001) v3.0.0",
+      "date": "2026-12-22T02:08:57Z",
       "tintColor": "#0FC060",
       "imageURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/app.asxw.s001.ios.png",
       "notify": true,
