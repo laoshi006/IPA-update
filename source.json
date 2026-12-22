@@ -76,11 +76,20 @@
       "localizedDescription": "javdb official app",
       "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
       "tintColor": "#0A84FF",
-      "version": "1.9.44",
-      "versionDate": "2026-12-10T01:11:41Z",
-      "size": 14682731,
-      "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa",
+      "version": "1.9.46",
+      "versionDate": "2026-12-22T11:09:02Z",
+      "size": 14724142,
+      "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
       "versions": [
+        {
+          "version": "1.9.46",
+          "buildVersion": "1.9.46",
+          "date": "2026-12-22T11:09:02Z",
+          "localizedDescription": "JavDB v1.9.46\n\n1. 圖片線路切換與加載失敗提示：網絡設置新增「圖片線路」切換選項（支持國際 CDN）\n2. 影評分享卡片支持使用原標題\n3. 「最近瀏覽」、「想看／看過」、收藏的演員／片商／系列／導演／番號、關注標籤、離線下載全面支持多選與批量刪除\n4. 影片详情頁磁力列表新增「全部／磁力／ED2K」類型篩選與排序菜單（記住排序偏好）\n5. 其他優化和BUG修復\n\n⚠️ Android 版系統要求： Android 10+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 sideloadly 和 altstore工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+          "size": 14724142,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.9.44",
           "buildVersion": "1.9.44",
@@ -115,15 +124,6 @@
           "localizedDescription": "JavDB v1.9.41\n\n- 修正離線下載閃退問題\n- 離線影片支援系統分享\n- 匯出的影片檔名改為「番號_下載完成日期」，方便辨認與整理\n\n⚠️ Android 版系統要求 Android 12+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
           "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.41/jdb_official_v1.9.41.1.ipa",
           "size": 14394317,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.9.40",
-          "buildVersion": "1.9.40",
-          "date": "2026-11-20T16:32:01Z",
-          "localizedDescription": "JavDB v1.9.40\n\n1.9.40 正式版更新內容：\n\n- 修正部分華為麒麟機型無法播放影片的問題\n- 增加平板支援橫向使用\n- 增加字號大小設定，可跟隨系統或手動選擇五種大小\n- 增加「APP切換列表畫面模糊」設定開關\n- 修復拖動進度後播放器卡住或從頭播放的問題\n- 修復iOS Face ID 被要求2次的問題\n- 其他優化和問題修復\n\n⚠️ Android 版系統要求 Android 12+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
-          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.40/jdb_official_v1.9.40.8.ipa",
-          "size": 14387781,
           "minOSVersion": "15.0"
         }
       ]
@@ -203,10 +203,10 @@
       "appID": "com.liuliuya.PiliNative"
     },
     {
-      "title": "JavDB 1.9.44",
-      "identifier": "com.javdb6.com-1.9.44",
-      "caption": "JavDB v1.9.44",
-      "date": "2026-12-10T01:11:41Z",
+      "title": "JavDB 1.9.46",
+      "identifier": "com.javdb6.com-1.9.46",
+      "caption": "JavDB v1.9.46",
+      "date": "2026-12-22T11:09:02Z",
       "tintColor": "#0A84FF",
       "imageURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
       "notify": true,
