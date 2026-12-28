@@ -76,11 +76,20 @@
       "localizedDescription": "javdb official app",
       "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
       "tintColor": "#0A84FF",
-      "version": "1.9.46",
-      "versionDate": "2026-12-22T11:09:02Z",
-      "size": 14724142,
-      "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+      "version": "1.9.47",
+      "versionDate": "2026-12-28T07:55:11Z",
+      "size": 14786667,
+      "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
       "versions": [
+        {
+          "version": "1.9.47",
+          "buildVersion": "1.9.47",
+          "date": "2026-12-28T07:55:11Z",
+          "localizedDescription": "JavDB v1.9.47\n\n- TOP250 榜單新增「VR」和「LTX破解」兩個分類\n- 影片列表新增「含LTX磁鏈」標識，方便快速識別帶 LTX 破解磁鏈的影片\n- 新增磁鏈提交功能，並在「我的」中新增「我的磁鏈提交」查看審核記錄\n- 影片詳情頁增加「想看破解版」按鈕 和「我的-求LTX破解」頁面，可收到LTX資源上線紅點通知。\n- 短評互動體驗優化：\n  - 支持直接點擊短評中的番號跳轉搜索\n  - 支持點擊短評中的磁鏈、ED2K 鏈接，彈出操作菜單快捷複製或打開\n- 詳情頁、清單、收藏、看過 / 想看等多個頁面頂部欄補充快捷搜索入口\n- 支付與訂單體驗優化\n- 其他性能和內存佔用優化以及 BUG 修復\n\n⚠️ Android 版系統要求： Android 10+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
+          "size": 14786667,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.9.46",
           "buildVersion": "1.9.46",
@@ -115,15 +124,6 @@
           "localizedDescription": "JavDB v1.9.42\n\n- 支持 Android 10 和 11\n- 「看短評」页恢复「上周热评」「上月热评」\n- 优化界面表现\n- 修复部分片源离线下载合并失败的问题。\n- 修复Android 指纹解锁问题。\n\n⚠️ Android 版系統要求 Android 10+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
           "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.42/jdb_official_v1.9.42.8.ipa",
           "size": 14526645,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.9.41",
-          "buildVersion": "1.9.41",
-          "date": "2026-11-21T11:48:21Z",
-          "localizedDescription": "JavDB v1.9.41\n\n- 修正離線下載閃退問題\n- 離線影片支援系統分享\n- 匯出的影片檔名改為「番號_下載完成日期」，方便辨認與整理\n\n⚠️ Android 版系統要求 Android 12+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
-          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.41/jdb_official_v1.9.41.1.ipa",
-          "size": 14394317,
           "minOSVersion": "15.0"
         }
       ]
@@ -203,10 +203,10 @@
       "appID": "com.liuliuya.PiliNative"
     },
     {
-      "title": "JavDB 1.9.46",
-      "identifier": "com.javdb6.com-1.9.46",
-      "caption": "JavDB v1.9.46",
-      "date": "2026-12-22T11:09:02Z",
+      "title": "JavDB 1.9.47",
+      "identifier": "com.javdb6.com-1.9.47",
+      "caption": "JavDB v1.9.47",
+      "date": "2026-12-28T07:55:11Z",
       "tintColor": "#0A84FF",
       "imageURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
       "notify": true,

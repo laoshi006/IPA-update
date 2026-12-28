@@ -848,8 +848,35 @@
       "sha256": "93c48eed69730ac4917f5ecaabcd50c40a222296cecc03495b537e7bb67eae20",
       "size": 14724142,
       "updatedAt": "2026-12-22T11:08:49Z"
+    },
+    "957040110": {
+      "hasIcon": true,
+      "iconURL": "https://raw.githubusercontent.com/laoshi006/IPA-update/main/icons/com.javdb6.com.png",
+      "meta": {
+        "buildVersion": "1.9.47",
+        "bundleIdentifier": "com.javdb6.com",
+        "entitlements": [],
+        "entitlementsSource": "none",
+        "iconName": "Payload/Runner.app/AppIcon60x60@2x.png",
+        "minOSVersion": "15.0",
+        "name": "JavDB",
+        "privacy": {
+          "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+          "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+          "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+          "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+        },
+        "version": "1.9.47",
+        "warnings": [
+          "未在二进制中找到可解析的代码签名 entitlements"
+        ]
+      },
+      "repo": "bdvajstudio/javdb",
+      "sha256": "72b3c7600629d8df5aff00ea605b46a4c424057da2124a9c818545c365c4c034",
+      "size": 14786667,
+      "updatedAt": "2026-12-28T07:54:51Z"
     }
   },
-  "updatedAt": "2026-12-22T19:24:29Z",
+  "updatedAt": "2026-12-28T11:41:36Z",
   "version": 1
 }
